@@ -1,0 +1,154 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 15.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[      4752,        146]
+NotebookOptionsPosition[      3183,        109]
+NotebookOutlinePosition[      3584,        125]
+CellTagsIndexPosition[      3541,        122]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell["Lecture 5 - Q2: Integral and derivative", "Title",ExpressionUUID->"e4e7df7e-d3aa-9347-afde-e49c3b76aad7"],
+
+Cell["\<\
+Exercise: Integrate the expression f(x) = sin(x) e^(-x), and then take its \
+derivative.\
+\>", "Text",ExpressionUUID->"b5c9d04d-413e-4c40-bb0c-517d87707204"],
+
+Cell["f[x_] := Sin[x] Exp[-x]", "Input",
+ CellLabel->"In[11]:=",ExpressionUUID->"419827c6-0bea-3848-8fa2-c3dcf098c926"],
+
+Cell[CellGroupData[{
+
+Cell["Integral", "Section",ExpressionUUID->"f0631d03-433f-2b45-864d-6e3ea7db4455"],
+
+Cell[CellGroupData[{
+
+Cell["F = Integrate[f[x], x]", "Input",
+ CellLabel->"In[12]:=",ExpressionUUID->"2eebe614-7a98-0c43-9293-bcbd3fd7859f"],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"-", 
+   FractionBox["1", "2"]}], " ", 
+  SuperscriptBox["\[ExponentialE]", 
+   RowBox[{"-", "x"}]], " ", 
+  RowBox[{"(", 
+   RowBox[{
+    RowBox[{"Cos", "[", "x", "]"}], "+", 
+    RowBox[{"Sin", "[", "x", "]"}]}], ")"}]}]], "Output",
+ CellChangeTimes->{4.006426198664732*^9},
+ CellLabel->"Out[12]=",ExpressionUUID->"e845d5ee-9349-8848-9d5d-dfc581b67b86"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Derivative of the result", "Section",ExpressionUUID->"9d61675c-d523-4042-bc5a-c862ceebb746"],
+
+Cell[CellGroupData[{
+
+Cell["dF = D[F, x]", "Input",
+ CellLabel->"In[13]:=",ExpressionUUID->"3324da45-2a0f-ed48-abf7-3478ac562012"],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{
+   RowBox[{"-", 
+    FractionBox["1", "2"]}], " ", 
+   SuperscriptBox["\[ExponentialE]", 
+    RowBox[{"-", "x"}]], " ", 
+   RowBox[{"(", 
+    RowBox[{
+     RowBox[{"Cos", "[", "x", "]"}], "-", 
+     RowBox[{"Sin", "[", "x", "]"}]}], ")"}]}], "+", 
+  RowBox[{
+   FractionBox["1", "2"], " ", 
+   SuperscriptBox["\[ExponentialE]", 
+    RowBox[{"-", "x"}]], " ", 
+   RowBox[{"(", 
+    RowBox[{
+     RowBox[{"Cos", "[", "x", "]"}], "+", 
+     RowBox[{"Sin", "[", "x", "]"}]}], ")"}]}]}]], "Output",
+ CellChangeTimes->{4.0064261986941833`*^9},
+ CellLabel->"Out[13]=",ExpressionUUID->"7380c943-1f25-bb46-b641-7f9c21835031"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Simplify[dF]", "Input",
+ CellLabel->"In[14]:=",ExpressionUUID->"bd40bbf5-8440-ca4c-b9c5-9efdbf552b36"],
+
+Cell[BoxData[
+ RowBox[{
+  SuperscriptBox["\[ExponentialE]", 
+   RowBox[{"-", "x"}]], " ", 
+  RowBox[{"Sin", "[", "x", "]"}]}]], "Output",
+ CellChangeTimes->{4.006426198726061*^9},
+ CellLabel->"Out[14]=",ExpressionUUID->"797117e6-4d11-7d46-b639-8caffe3f897d"]
+}, Open  ]],
+
+Cell["\<\
+After simplification, the derivative of the integral gives back f(x) = e^(-x) \
+sin(x), as expected.\
+\>", "Text",ExpressionUUID->"c874f53a-d57b-0b4c-a07c-16491fb73e1b"]
+}, Open  ]]
+}, Open  ]]
+},
+WindowSize->{960, 472},
+WindowMargins->{{-5.5, Automatic}, {Automatic, -5.5}},
+FrontEndVersion->"15.0 for Microsoft Windows (64-bit) (July 2, 2026)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"ec5b3c6c-0ce7-fe40-8576-31968d33c019"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 111, 0, 96, "Title",ExpressionUUID->"e4e7df7e-d3aa-9347-afde-e49c3b76aad7"],
+Cell[690, 24, 167, 3, 33, "Text",ExpressionUUID->"b5c9d04d-413e-4c40-bb0c-517d87707204"],
+Cell[860, 29, 119, 1, 28, "Input",ExpressionUUID->"419827c6-0bea-3848-8fa2-c3dcf098c926"],
+Cell[CellGroupData[{
+Cell[1004, 34, 82, 0, 66, "Section",ExpressionUUID->"f0631d03-433f-2b45-864d-6e3ea7db4455"],
+Cell[CellGroupData[{
+Cell[1111, 38, 118, 1, 28, "Input",ExpressionUUID->"2eebe614-7a98-0c43-9293-bcbd3fd7859f"],
+Cell[1232, 41, 389, 11, 45, "Output",ExpressionUUID->"e845d5ee-9349-8848-9d5d-dfc581b67b86"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[1670, 58, 98, 0, 66, "Section",ExpressionUUID->"9d61675c-d523-4042-bc5a-c862ceebb746"],
+Cell[CellGroupData[{
+Cell[1793, 62, 108, 1, 28, "Input",ExpressionUUID->"3324da45-2a0f-ed48-abf7-3478ac562012"],
+Cell[1904, 65, 651, 20, 45, "Output",ExpressionUUID->"7380c943-1f25-bb46-b641-7f9c21835031"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2592, 90, 108, 1, 28, "Input",ExpressionUUID->"bd40bbf5-8440-ca4c-b9c5-9efdbf552b36"],
+Cell[2703, 93, 258, 6, 32, "Output",ExpressionUUID->"797117e6-4d11-7d46-b639-8caffe3f897d"]
+}, Open  ]],
+Cell[2976, 102, 179, 3, 33, "Text",ExpressionUUID->"c874f53a-d57b-0b4c-a07c-16491fb73e1b"]
+}, Open  ]]
+}, Open  ]]
+}
+]
+*)
+
