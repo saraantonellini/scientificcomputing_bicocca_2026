@@ -7,7 +7,7 @@ y = np.sin(x)
 fig, ax = plt.subplots()
 ax.plot(x, y)
 
-ax.set_xlabel("x")
-ax.set_ylabel("y")
+ax.set_xlabel("x [rad]")
+ax.set_ylabel("sin(x)")
 
 fig.savefig("plot.png")
