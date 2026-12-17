@@ -1,5 +1,5 @@
 def f(x):
-    return x**3 + 1
+    return x**2
 
 
 for x in range(5):
